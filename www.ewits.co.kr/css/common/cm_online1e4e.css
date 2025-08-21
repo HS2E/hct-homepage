@@ -429,7 +429,7 @@
 }
 
 /* ******************  온라인 문의 :: 문의하기 08 ********************** */
-.inquiry-style08{padding:50px 15px; background:#333 url(../../images/content/main_inquiry_bg.html) no-repeat 50% 50%; background-size:cover;}
+.inquiry-style08{padding:50px 15px; background:#333 url(www.ewits.co.kr/images/content/main_inquiry_bg.html) no-repeat 50% 50%; background-size:cover;}
 .inquiry-style08 .inquiry-style08-tit{color:#fff; margin-bottom:30px; font-size:32px; font-weight:500; letter-spacing:-1px;}
 /* 온라인문의 08 :: 내용 */
 .inquiry-style08 .inquiry-form{width:46.5%; }

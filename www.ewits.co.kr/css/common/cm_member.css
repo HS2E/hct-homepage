@@ -10,7 +10,7 @@
 
 /* 공통 :: 상단 진행과정 바 */
 .join-process-bar-con > ol{overflow:hidden;  margin:50px auto; text-align:center;}
-.join-process-bar-con > ol > li{display:inline-block; padding-left:80px; overflow:hidden; text-align:center; letter-spacing: -0.5px; background:url(../../images/board/process_arrow.png) no-repeat 0 50%}
+.join-process-bar-con > ol > li{display:inline-block; padding-left:80px; overflow:hidden; text-align:center; letter-spacing: -0.5px; background:url(www.ewits.co.kr/images/board/process_arrow.png) no-repeat 0 50%}
 .join-process-bar-con > ol > li:first-child{background:none;}
 .join-process-bar-con > ol > li .process-icon{float:left; width:48px; height:48px; color:#fff; background-color:#ccc; -webkit-border-radius:50%;-moz-border-radius:50%;-o-border-radius:50%;border-radius:50%;}
 .join-process-bar-con > ol > li.current .process-icon{background-color:#424446}

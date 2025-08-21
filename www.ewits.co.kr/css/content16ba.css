@@ -222,7 +222,7 @@
 .ci-logo-detail-wrapper{}
 .ci-logo-detail-box {margin-top:7rem}
 .ci-logo-detail-box:first-child{margin-top:0}
-.ci-logo-detail-box .ci-logo-box{padding:10rem 5rem; margin-bottom:2rem; border:1px solid #ddd; border-top:1px solid #222; text-align:center; background:#fff url(../images/content/ci_bg.jpg) repeat; box-sizing: border-box;}
+.ci-logo-detail-box .ci-logo-box{padding:10rem 5rem; margin-bottom:2rem; border:1px solid #ddd; border-top:1px solid #222; text-align:center; background:#fff url(www.ewits.co.kr/images/content/ci_bg.jpg) repeat; box-sizing: border-box;}
 .ci-logo-detail-box .ci-logo-box img {max-width: 100%;}
 .ci-detail-tit {display: block; font-size: 2rem; font-weight: 600; letter-spacing: -0.05em; color: #555555; line-height: 1.3em; padding-bottom: 0.5rem;}
 .ci-detail-txt {font-size:1.8rem; color:#444444;  line-height:1.33em; letter-spacing: -0.05em;}
@@ -298,9 +298,9 @@
 .pro-list li {width: calc((100% - 6rem) / 3); margin-right: 3rem; border-radius:30px;}
 .pro-list li:last-of-type {margin-right: 0;}
 .pro-list.mobile li .bg {width: 100%; display: block; height: 0; padding-top: 125.005%; border-radius: 30px;}
-.pro-list.mobile li:first-child .bg {background: url(../images/content/wpc_img.png) no-repeat; background-size: cover;}
-.pro-list.mobile li:nth-child(2) .bg {background: url(../images/content/mst_img.jpg) no-repeat; background-size: cover;}
-.pro-list.mobile li:nth-child(3) .bg {background: url(../images/content/nfc_img.jpg) no-repeat; background-size: cover;}
+.pro-list.mobile li:first-child .bg {background: url(www.ewits.co.kr/images/content/wpc_img.png) no-repeat; background-size: cover;}
+.pro-list.mobile li:nth-child(2) .bg {background: url(www.ewits.co.kr/images/content/mst_img.jpg) no-repeat; background-size: cover;}
+.pro-list.mobile li:nth-child(3) .bg {background: url(www.ewits.co.kr/images/content/nfc_img.jpg) no-repeat; background-size: cover;}
 .pro-list.mobile .pro-item {position: relative;background-color: #000; border-radius: 30px;}
 .pro-list.mobile .pro-item .item-tit {font-size:4.2rem; letter-spacing:-0.05em; color: #fff; font-weight: 700; line-height:1.1;}
 .pro-list.mobile .pro-item .item-full-tit {display:inline-block; font-size:2.2rem; letter-spacing:-0.05em; color: #fff; font-weight: 500; line-height:1.3636em; margin-top: 8px;}
@@ -664,7 +664,7 @@ justify-content: center;}
 .recruit-process-list li .txt-box {margin-top: 3.5rem;}
 .recruit-process-list li .txt-box .txt01 {font-size: 1.8rem; font-weight: 700; letter-spacing: -0.05em; color: #555555; line-height: 1.1em;}
 .recruit-process-list li .txt-box .txt02 {font-size: 1.6rem; font-weight: 400; letter-spacing: -0.025em; color: #888888; line-height: 1.5em; padding-top: 1rem;}
-.recruit-inquiry-con {padding: 9.5rem 0 12rem; text-align: center; background: url(../images/content/recruit_inquiry_bg.jpg)no-repeat center/cover;}
+.recruit-inquiry-con {padding: 9.5rem 0 12rem; text-align: center; background: url(www.ewits.co.kr/images/content/recruit_inquiry_bg.jpg)no-repeat center/cover;}
 .recruit-inquiry-con .recruit-inquiry-box {display: flex; align-items: center; justify-content: center; text-align: center; width: 100%; max-width: 60rem; height: 8rem; margin: 0 auto 3rem; background: #fff; border-radius: 4rem; font-size: 2.2rem; letter-spacing: -0.025em; color: #222222;}
 .recruit-inquiry-con .recruit-inquiry-box strong {display: block; margin-left: 1rem;}
 .recruit-inquiry-btn {display: inline-flex; align-items: center; justify-content: center; padding: 0.5rem 1rem; border-bottom: 2px solid #6b6b6b; font-size: 1.6rem; font-weight: 400; letter-spacing: -0.05em; color: #555555; line-height: 1.3em;} 
@@ -686,7 +686,7 @@ justify-content: center;}
 .ethical-page {padding-bottom: 14rem;}
 /* -------- 임직원 행동지침 -------- */
 .ethical-top-banner {display: flex; align-items: center; justify-content: center; text-align: center; margin-bottom: 9rem; border-radius: 17rem; height: 34rem;}
-.ethical-top-banner.employee {background: url(../images/content/ethical_employee_img.jpg)no-repeat center/cover;}
+.ethical-top-banner.employee {background: url(www.ewits.co.kr/images/content/ethical_employee_img.jpg)no-repeat center/cover;}
 .ethical-top-banner .inner .tit {font-size: 4rem; font-weight: 700; letter-spacing: -0.05em; color: #fff; line-height: 1.3em;}
 .ethical-txt-box {padding: 5.5rem 0; border-bottom: 1px solid #dddddd;}
 .ethical-txt-box:first-of-type {padding-top: 0;}
@@ -724,7 +724,7 @@ justify-content: center;}
 
 
 /* -------- 분쟁광물관리정책 확인 -------- */
-.ethical-top-banner.mineral {background: url(../images/content/ethical_conflict_minerals_img.jpg)no-repeat center/cover; margin-bottom: 0;}
+.ethical-top-banner.mineral {background: url(www.ewits.co.kr/images/content/ethical_conflict_minerals_img.jpg)no-repeat center/cover; margin-bottom: 0;}
 .ethical-top-banner .inner .txt {font-size: 1.8rem; font-weight: 400; letter-spacing: -0.025em; color: #fff; line-height: 1.66em; padding-top: 2rem;}
 .mineral-con01 {padding: 30rem 0 11rem; margin-top: -17rem; background: #f6f6f6;}
 .mineral-con01 .mineral-map-box {position: relative; max-width: 155rem; margin: 0 auto;}
