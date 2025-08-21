@@ -141,7 +141,7 @@ table, th, td{word-break:break-word;}
 	left:0; top:calc(-1*var(--height-top)); 
 	width:100%; 
 	height:0; 
-	background: #fff url('www.ewits.co.kr/images/common/gnbBg.jpg') center/cover no-repeat; 
+	background: #fff url('www.hs2e.co.kr/images/common/gnbBg.jpg') center/cover no-repeat; 
 	z-index:98;
 	opacity:0;
 	transition:height 0.3s ease-in-out, opacity 0.2s ease-in-out;
