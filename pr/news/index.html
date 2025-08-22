@@ -69,6 +69,22 @@
 		.news-page .bbs-basic-gallery-con19-list-con li .gallery-thumb-box .gallery-thumb {
 			padding-top: 100%;
 		}
+		
+		/* 이미지 비율 유지하면서 컨테이너 꽉 채우기 */
+		.news-page .bbs-basic-gallery-con19-list-con li .gallery-thumb-box .gallery-thumb img {
+			position: absolute;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+			object-position: center;
+		}
+		
+		.news-page .bbs-basic-gallery-con19-list-con li .gallery-thumb-box .gallery-thumb {
+			position: relative;
+			overflow: hidden;
+		}
 	</style>
 
 	<script>
@@ -130,7 +146,7 @@
 			</div>
 			</li>
 			<li class="gnb2">
-				<a href="/service/">서비스소개</a>
+				<a href="/service/">서비스 소개</a>
 				<div class="gnb-2dep">
 					<ul>
 						<li><a href="service/receipt_rx3609.html?anchor=content"><span>IT</span></a></li>
@@ -246,7 +262,7 @@
 							</button>
 							<ul class="location-menu-con cm-drop-list-JS">
 								<li><a href="/company/overview/">회사소개</a></li>
-								<li><a href="/service/">서비스소개</a></li>
+								<li><a href="/service/">서비스 소개</a></li>
 
 								<li><a href="/pr/news/">PR</a></li>
 								<li><a href="/recruit/process/">채용정보</a></li>
@@ -306,42 +322,35 @@
 					<!-----------------------------------------------------  게시판 리스트 시작 ------------------------------------------------------------------------------------------------------------------------------------->
 					<!-- 갤러리형 시작 -->
 					<article class="gallery-con19-list-con">
-
-						<aside class="bbs-top-list-box top-search-center"><!-- 센터정렬 : top-search-center 추가 -->
-							<div class="board-search-box search-style-radius">
-								<!-- 라인형 기본 / 밑줄형 search-style-bottom-line / 원형배경 search-style-radius -->
-								<form name="bbs_search_form" method="get" action="https://www.hs2e.co.kr/news/">
-									<div class="board-search-inner clearfix">
-										<!-- Custom Select 사용할수 없는경우 클래스 삭제 -->
-										<div class="board-custom-select-box custom-select-box ">
-											<select name="search_item" class="search-subject-select custom-select">
-												<option value="subject">제목</option>
-												<option value="content">내용</option>
-												<option value="name">작성자</option>
-											</select>
-										</div>
-										<input placeholder="검색어를 입력해 주세요." type="search" name="search_order"
-											class="search-word" value="">
-										<button type="submit" class="bbs-search-btn" title="Search"><i
-												class="xi-search"></i></button>
-									</div>
-								</form>
-							</div>
-						</aside>
-
 						<ul class="bbs-basic-gallery-con19-list-con clearfix">
-
 							<li>
-								<a href="https://www.newsis.com/view/NISX20250814_0003290805" target='_BLANK'>
+								<a href="https://toss.im/career/article/secu_mle" target="_blank"
+									rel="noopener noreferrer">
 									<div class="gallery-info-box">
-										<span class="news-category">#보도자료</span>
-										<strong class="gal-tit">[25.08.14] 에이치에스투이 헬스케어테크, 상반기 영업이익 30억…전년比
-											74.7%↑</strong>
+										<span class="news-category">#채용정보</span>
+										<strong class="gal-tit">[25.01.15] 토스 보안팀 채용 - 머신러닝 엔지니어 포지션</strong>
 									</div>
 									<div class="gallery-thumb-box">
 										<span class="gallery-thumb">
-											<img src="../images/icon/thumbnail.jpg"
-												alt="에이치에스투이 헬스케어테크, 상반기 영업이익 30억…전년比 74.7%↑ 썸네일">
+											<img src="https://i.namu.wiki/i/GvY9bHtkXGt9jKX7oTBk_Timc8GB8RMSKlGXPbvFTYWGKGiLRjv5qoX39kJ7hG4Ia6I_X9zgVxN3AbaPNvpz3g.webp"
+												alt="토스 보안팀 채용 - 머신러닝 엔지니어 포지션 썸네일">
+										</span>
+										<span class="gallery-more-btn"><i class="xi-plus"></i></span>
+									</div>
+								</a>
+							</li>
+
+							<li>
+								<a href="https://news.nate.com/view/20250821n28118" target="_blank"
+									rel="noopener noreferrer">
+									<div class="gallery-info-box">
+										<span class="news-category">#금융뉴스</span>
+										<strong class="gal-tit">[25.08.21] 토스뱅크, 신용카드 수수료 15% 인하…OTT 결제 서비스 도입</strong>
+									</div>
+									<div class="gallery-thumb-box">
+										<span class="gallery-thumb">
+											<img src="https://i.namu.wiki/i/GvY9bHtkXGt9jKX7oTBk_Timc8GB8RMSKlGXPbvFTYWGKGiLRjv5qoX39kJ7hG4Ia6I_X9zgVxN3AbaPNvpz3g.webp"
+												alt="토스뱅크, 신용카드 수수료 15% 인하…OTT 결제 서비스 도입 썸네일">
 										</span>
 										<span class="gallery-more-btn"><i class="xi-plus"></i></span>
 									</div>
@@ -350,16 +359,17 @@
 
 
 							<li>
-								<a href="https://www.newsis.com/view/NISX20250731_0003273216" target='_BLANK'>
+								<a href="https://news.zum.com/articles/100289306/%EC%97%85%EB%B9%84%ED%8A%B8-%EB%B2%95%EC%9D%B8-%EA%B3%A0%EA%B0%9D-100%EA%B3%B3-%EB%8F%8C%ED%8C%8C-%EB%B2%95%EC%9D%B8-%EC%8B%9C%EC%9E%A5%EB%8F%84-1%EC%9C%84-%ED%95%9C%ED%88%AC%EC%A6%9D%EA%B6%8C%ED%86%A0%EC%8A%A4-%EC%BF%A1%EA%B2%BD%EC%A0%9C"
+									target="_blank" rel="noopener noreferrer">
 									<div class="gallery-info-box">
-										<span class="news-category">#보도자료</span>
-										<strong class="gal-tit">[25.07.31] 에이치에스투이 헬스케어테크, 현대케피코에 전기차 완속충전기 공급
-											개시</strong>
+										<span class="news-category">#금융뉴스</span>
+										<strong class="gal-tit">[25.01.15] 업비트 법인 고객 100곳 돌파…법인 시장도 1위, 한투증권 토스
+											쿡경제</strong>
 									</div>
 									<div class="gallery-thumb-box">
 										<span class="gallery-thumb">
-											<img src="../images/icon/thumbnail.jpg"
-												alt="에이치에스투이 헬스케어테크, 현대케피코에 전기차 완속충전기 공급 개시 썸네일">
+											<img src="https://i.namu.wiki/i/GvY9bHtkXGt9jKX7oTBk_Timc8GB8RMSKlGXPbvFTYWGKGiLRjv5qoX39kJ7hG4Ia6I_X9zgVxN3AbaPNvpz3g.webp"
+												alt="업비트 법인 고객 100곳 돌파…법인 시장도 1위, 한투증권 토스 쿡경제 썸네일">
 										</span>
 										<span class="gallery-more-btn"><i class="xi-plus"></i></span>
 									</div>
@@ -368,134 +378,22 @@
 
 
 							<li>
-								<a href="https://www.newspim.com/news/view/20250730001001" target='_BLANK'>
+								<a href="https://www.asiatoday.co.kr/kn/view.php?key=20250818010008161&ref=main_midtop&ref=section_topnews"
+									target="_blank" rel="noopener noreferrer">
 									<div class="gallery-info-box">
-										<span class="news-category">#보도자료</span>
-										<strong class="gal-tit">[25.07.30] 에이치에스투이 헬스케어테크 자회사 비욘드아이, 비콘아이앤씨 디스플레이
-											사업부문 인수</strong>
+										<span class="news-category">#기업뉴스</span>
+										<strong class="gal-tit">[25.08.18] 토스, AI 기반 금융 서비스 혁신으로 시장 점유율 확대</strong>
 									</div>
 									<div class="gallery-thumb-box">
 										<span class="gallery-thumb">
-											<img src="../images/icon/thumbnail.jpg"
-												alt="에이치에스투이 헬스케어테크 자회사 비욘드아이, 비콘아이앤씨 디스플레이 사업부문 인수 썸네일">
+											<img src="https://i.namu.wiki/i/GvY9bHtkXGt9jKX7oTBk_Timc8GB8RMSKlGXPbvFTYWGKGiLRjv5qoX39kJ7hG4Ia6I_X9zgVxN3AbaPNvpz3g.webp"
+												alt="토스, AI 기반 금융 서비스 혁신으로 시장 점유율 확대 썸네일">
 										</span>
 										<span class="gallery-more-btn"><i class="xi-plus"></i></span>
 									</div>
 								</a>
 							</li>
-
-
-							<li>
-								<a href="https://www.newsis.com/view/NISX20250714_0003250355" target='_BLANK'>
-									<div class="gallery-info-box">
-										<span class="news-category">#보도자료</span>
-										<strong class="gal-tit">[25.07.14] 에이치에스투이 헬스케어테크, SMAPP 인증 무선충전기 2종 공급
-											개시</strong>
-									</div>
-									<div class="gallery-thumb-box">
-										<span class="gallery-thumb">
-											<img src="../images/icon/thumbnail.jpg"
-												alt="에이치에스투이 헬스케어테크, SMAPP 인증 무선충전기 2종 공급 개시 썸네일">
-										</span>
-										<span class="gallery-more-btn"><i class="xi-plus"></i></span>
-									</div>
-								</a>
-							</li>
-
-
-							<li>
-								<a href="https://www.edaily.co.kr/News/Read?newsId=02617446642233208&amp;mediaCodeNo=257&amp;OutLnkChk=Y"
-									target='_BLANK'>
-									<div class="gallery-info-box">
-										<span class="news-category">#보도자료</span>
-										<strong class="gal-tit">[25.07.10] 에이치에스투이 헬스케어테크, 삼성 ‘갤럭시 Z폴드7·워치 8시리즈’
-											무선충전 모듈 공급</strong>
-									</div>
-									<div class="gallery-thumb-box">
-										<span class="gallery-thumb">
-											<img src="../images/icon/thumbnail.jpg"
-												alt="에이치에스투이 헬스케어테크, 삼성 ‘갤럭시 Z폴드7·워치 8시리즈’ 무선충전 모듈 공급 썸네일">
-										</span>
-										<span class="gallery-more-btn"><i class="xi-plus"></i></span>
-									</div>
-								</a>
-							</li>
-
-
-							<li>
-								<a href="https://www.newspim.com/news/view/20250611000053" target='_BLANK'>
-									<div class="gallery-info-box">
-										<span class="news-category">#보도자료</span>
-										<strong class="gal-tit">[25.06.11] 에이치에스투이 헬스케어테크, '월드클래스 플러스 사업'
-											선정</strong>
-									</div>
-									<div class="gallery-thumb-box">
-										<span class="gallery-thumb">
-											<img src="../images/icon/thumbnail.jpg"
-												alt="에이치에스투이 헬스케어테크, '월드클래스 플러스 사업' 선정 썸네일">
-										</span>
-										<span class="gallery-more-btn"><i class="xi-plus"></i></span>
-									</div>
-								</a>
-							</li>
-
-
-							<li>
-								<a href="https://www.edaily.co.kr/News/Read?newsId=03814646642198440&amp;mediaCodeNo=257&amp;OutLnkChk=Y"
-									target='_BLANK'>
-									<div class="gallery-info-box">
-										<span class="news-category">#보도자료</span>
-										<strong class="gal-tit">[25.06.04] 에이치에스투이 헬스케어테크, ‘EV 트렌드 코리아’서 EV 유·무선충전기
-											전시</strong>
-									</div>
-									<div class="gallery-thumb-box">
-										<span class="gallery-thumb">
-											<img src="../images/icon/thumbnail.jpg"
-												alt="에이치에스투이 헬스케어테크, ‘EV 트렌드 코리아’서 EV 유·무선충전기 전시 썸네일">
-										</span>
-										<span class="gallery-more-btn"><i class="xi-plus"></i></span>
-									</div>
-								</a>
-							</li>
-
-
-							<li>
-								<a href="https://www.edaily.co.kr/News/Read?newsId=02656806642171216&amp;mediaCodeNo=257&amp;OutLnkChk=Y"
-									target='_BLANK'>
-									<div class="gallery-info-box">
-										<span class="news-category">#보도자료</span>
-										<strong class="gal-tit">[25.05.21] 에이치에스투이 헬스케어테크, '갤럭시 S25 엣지'에 초박형 무선
-											충전솔루션 탑재</strong>
-									</div>
-									<div class="gallery-thumb-box">
-										<span class="gallery-thumb">
-											<img src="../images/icon/thumbnail.jpg"
-												alt="에이치에스투이 헬스케어테크, '갤럭시 S25 엣지'에 초박형 무선 충전솔루션 탑재 썸네일">
-										</span>
-										<span class="gallery-more-btn"><i class="xi-plus"></i></span>
-									</div>
-								</a>
-							</li>
-
-
-							<li>
-								<a href="https://www.sedaily.com/NewsView/2GSVD8MUM6" target='_BLANK'>
-									<div class="gallery-info-box">
-										<span class="news-category">#보도자료</span>
-										<strong class="gal-tit">[25.05.20] 켐트로닉스, 영남 산불 피해 지원 위해 4321만원 기부</strong>
-									</div>
-									<div class="gallery-thumb-box">
-										<span class="gallery-thumb">
-											<img src="www.hs2e.co.kr/../data/bbsData/17476995239.png"
-												alt="켐트로닉스, 영남 산불 피해 지원 위해 4321만원 기부 썸네일">
-										</span>
-										<span class="gallery-more-btn"><i class="xi-plus"></i></span>
-									</div>
-								</a>
-							</li>
-
 						</ul>
-
 					</article>
 					<!-- 갤러리형 종료 -->
 
@@ -507,13 +405,9 @@
 	-->
 
 					<div class="paging paging-style03">
-						<a href='javascript:;' class='cur'>1</a> <a
-							href='newsbedb.html?search_item=&amp;search_order=&amp;startPage=9'>2</a> <a
-							href='news0e05.html?search_item=&amp;search_order=&amp;startPage=18'>3</a> <a
-							href='news2077.html?search_item=&amp;search_order=&amp;startPage=27'>4</a> <a
-							href='news3e59.html?search_item=&amp;search_order=&amp;startPage=36'>5</a> <a
-							href='news8d6b.html?search_item=&amp;search_order=&amp;startPage=45' onfocus=this.blur()
-							class='paging-arrow paging-next' title='next'><i class='xi-angle-right-min'></i></a>
+						<a href='javascript:;' class='cur'>1</a>
+						<a href='news8d6b.html?search_item=&amp;search_order=&amp;startPage=45' onfocus=this.blur()
+							class='paging-arrow paging-next' title='next'></a>
 					</div>
 
 					<!--
@@ -637,7 +531,7 @@
 					<div class="sitemap-modal-tit-con-08 cm-modal-tit-con">
 						<div class="sitemap-tit-box">
 							<h4 class="tit sitemap-effect-y">건강한 사회, <br>지속 가능한</h4>
-							<p class="txt sitemap-effect-y">헬스케어 생태계<br class="pc-br">를 실현해 나갑니다</p>
+							<p class="txt sitemap-effect-y">헬스케어 생태계를<br class="pc-br">실현해 나갑니다</p>
 						</div>
 
 						<div class="sitemap-btn-box sitemap-effect-y">
