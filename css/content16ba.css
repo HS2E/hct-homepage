@@ -55,7 +55,7 @@
 /* -------- CEO 인사말 -------- */
 .greeting-page {padding-bottom: 15rem; margin-top: -3rem;}
 .ceo-top-con {position: relative;}
-.ceo-top-con::before {position: absolute; content: ""; top: 0; left: 0; width: 100%; height: 100%; background: center / cover no-repeat url("../images/content/ceo_bg.jpg");}
+.ceo-top-con::before {position: absolute; content: ""; top: 0; left: 0; width: 100%; height: 100%; background: center / cover no-repeat url("images/content/ceo_bg.jpg");}
 .ceo-top-con .inner {display: flex; align-items: center; justify-content: space-between; position: relative; z-index: 1;}
 .ceo-top-con .top-tit {font-size: 2rem; font-style: italic; font-weight: 700; letter-spacing: 0.05em; line-height: 1.5em; color: var(--main-color); padding-bottom: 2rem;}
 .ceo-top-con .top-txt {font-size: 4.2rem; font-weight: 600; letter-spacing: -0.075em; line-height: 1.3em; color: #222;}
@@ -155,7 +155,7 @@
 .location-list-box .root_daum_roughmap .wrap_map {height: 30rem;}
 
 /* 글로벌 */
-.global-map-con{position:relative; width: 100%; height: 750px; z-index: 1; background: center / cover no-repeat url("../images/content/global_location_bg.jpg");}
+.global-map-con{position:relative; width: 100%; height: 750px; z-index: 1; background: center / cover no-repeat url("images/content/global_location_bg.jpg");}
 .global-map-con > img{position: absolute; top: 50%; left: 50%; margin-top: -46rem; margin-left: -96rem; max-width: 192rem; display: block; z-index: 1; transition: opacity 1.2s ease-in-out;}
 .global-map-con .marker {position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); display: flex; align-items: center; justify-content: center; width: 15rem; height: 5rem; border-radius: 2.5rem; background-color: #152c51;}
 .global-map-con .marker img {max-width: 100%;}

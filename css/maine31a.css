@@ -147,7 +147,7 @@
 
 
 /* ******************  메인 컨텐츠 ********************** */
-#mainContent{background: url("../images/main/cm_main_bg.png") center top no-repeat; background-size: cover;}
+#mainContent{background: url("images/main/cm_main_bg.png") center top no-repeat; background-size: cover;}
 /* -------- 메인 컨텐츠 :: 공통 -------- */
 /* 공통 :: 타이틀 */
 .main-tit-box{}
